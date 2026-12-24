@@ -190,7 +190,7 @@ body.lock{overflow:hidden}
 
 /* work index rows */
 .rows{border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:56px minmax(0,1.5fr) minmax(0,1fr) 130px 92px 34px;gap:18px;align-items:center;
+.row{display:grid;grid-template-columns:52px minmax(0,1.2fr) minmax(0,1.2fr) 156px 88px 30px;gap:18px;align-items:center;
   padding:22px 6px;border-bottom:1px solid var(--line-soft);transition:.22s;position:relative}
 .row:hover{background:rgba(239,235,227,.035)}
 .row .n{font-family:var(--mono);font-size:10px;color:var(--mute-2);letter-spacing:.1em}
@@ -200,7 +200,7 @@ body.lock{overflow:hidden}
 .row .a{justify-self:end;font-family:var(--mono);font-size:13px;color:var(--mute);transition:.2s}
 .row:hover .a{color:var(--lime);transform:translateX(3px)}
 .row .live{font-family:var(--mono);font-size:9px;color:var(--lime);letter-spacing:.08em}
-.rows-head{display:grid;grid-template-columns:56px minmax(0,1.5fr) minmax(0,1fr) 130px 92px 34px;gap:18px;
+.rows-head{display:grid;grid-template-columns:52px minmax(0,1.2fr) minmax(0,1.2fr) 156px 88px 30px;gap:18px;
   padding:0 6px 12px;border-bottom:1px solid var(--line)}
 
 /* ---------- case pages ---------- */
