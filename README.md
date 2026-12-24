@@ -2,7 +2,7 @@
 
 My portfolio site. Near-black, big type, one lime accent, and collaborator cursors that move around the hero the way they do in a shared Figma file.
 
-**Live:** https://kareemmohamed7.github.io/portfolio/
+**Live:** https://kareemmohamed7.github.io/portfolio-v2/
 
 ## Pages
 
