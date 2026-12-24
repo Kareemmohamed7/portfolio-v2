@@ -56,6 +56,8 @@
 
   /* ---------- contact form ---------- */
   var form = document.querySelector('[data-contact-form]');
+  /* FormSubmit endpoint. Swap this one string for the random alias once his address is confirmed. */
+  var FS_ENDPOINT = 'https://formsubmit.co/ajax/kareemmoohamedd@gmail.com';
   if (form) {
     var budget = '';
     form.querySelectorAll('[data-budget]').forEach(function (chip) {
@@ -71,9 +73,10 @@
       data.append('budget', budget || 'not set');
       data.append('_subject', 'Portfolio enquiry from ' + (data.get('name') || 'the site'));
       status.className = 'form-note'; status.textContent = 'sending…';
-      fetch('https://formsubmit.co/ajax/kareemmoohamedd@gmail.com', {
+      fetch(FS_ENDPOINT, {
         method: 'POST', headers: { Accept: 'application/json' }, body: data
-      }).then(function (r) { return r.json(); }).then(function () {
+      }).then(function (r) { return r.json(); }).then(function (res) {
+        if (String(res && res.success) !== 'true') { throw new Error((res && res.message) || 'not accepted'); }
         form.reset(); budget = '';
         form.querySelectorAll('[data-budget]').forEach(function (c) { c.classList.remove('on'); });
         status.className = 'form-ok';
